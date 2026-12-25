@@ -16,11 +16,11 @@ const Footer = () => {
                             </div>
                             <div className='mt-5'>
                                 <p className='m-0'>Call</p>
-                                <p className='fw-bold text-primary'>+91 9714198743</p>
+                                <p className='fw-bold text-primary'>+91 2605426389</p>
                             </div>
                             <div>
                                 Email
-                                <p className='fw-bold text-primary'>anilgupta2847@gmail.com</p>
+                                <p className='fw-bold text-primary'>hetsenterprises@gmail.com</p>
                             </div>
                             {/* <div className='socil_icons'>
                                 <i><FaFacebookF /></i>
